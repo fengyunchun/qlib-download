@@ -1,13 +1,12 @@
 # Data Collector
-
+#从国内的免费行情数据网站http://baostock.com下载数据
 ## Introduction
 
 Scripts for data collection
 
-- yahoo: get *US/CN* stock data from *Yahoo Finance*
-- fund: get fund data from *http://fund.eastmoney.com*
+- twtl: get *CN* stock data from *baostock*
+- fund: get fund data from *http://baostock.com*
 - cn_index: get *CN index* from *http://www.csindex.com.cn*, *CSI300*/*CSI100*
-- us_index: get *US index* from *https://en.wikipedia.org/wiki*, *SP500*/*NASDAQ100*/*DJIA*/*SP400*
 - contrib: scripts for some auxiliary functions
 
 
